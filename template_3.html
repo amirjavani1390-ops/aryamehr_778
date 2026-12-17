@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نام برند مشتری | پیشنهاد ویژه</title>
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+  <style>
+    :root {
+      --red: #dc2626;        /* قرمز اصلی - قابل تغییر */
+      --red-dark: #991b1b;   /* قرمز تیره */
+      --dark: #0f172a;       /* مشکی تیره */
+      --surface: #ffffff;    /* سفید */
+      --bg: #fff5f5;         /* پس‌زمینه خیلی ملایم مایل به قرمز */
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Vazirmatn', sans-serif; }
+    body { background: var(--bg); color: var(--dark); line-height: 1.65; }
+    .container { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+
+    /* نوار بالایی */
+    header { background: var(--dark); color: var(--surface); padding: 14px 0; border-bottom: 3px solid var(--red); position: sticky; top: 0; z-index: 10; }
+    .nav { display: flex; justify-content: space-between; align-items: center; }
+    .brand { font-weight: 900; font-size: 1.2rem; letter-spacing: -0.3px; }
+    .brand span { color: var(--red); }
+    .nav-cta { background: var(--red); color: var(--surface); padding: 8px 16px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 0.9rem; }
+    .nav-cta:hover { background: var(--red-dark); }
+
+    /* هیرو */
+    .hero { padding: 48px 0 36px; text-align: center; }
+    .tag { display: inline-block; background: var(--red); color: var(--surface); padding: 5px 14px; border-radius: 99px; font-size: 0.85rem; font-weight: 700; margin-bottom: 16px; }
+    .hero h1 { font-size: 2rem; font-weight: 900; margin-bottom: 14px; color: var(--dark); }
+    .hero h1 span { color: var(--red); }
+    .hero p { max-width: 620px; margin: 0 auto 24px; color: #334155; font-size: 1.05rem; }
+    .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn-red { background: var(--red); color: var(--surface); padding: 12px 24px; border-radius: 10px; text-decoration: none; font-weight: 700; border: 2px solid var(--dark); box-shadow: 4px 4px 0 var(--dark); }
+    .btn-dark { background: var(--surface); color: var(--dark); padding: 12px 24px; border-radius: 10px; text-decoration: none; font-weight: 700; border: 2px solid var(--dark); box-shadow: 4px 4px 0 var(--dark); }
+
+    /* کارت‌ها */
+    .section-title { text-align: center; font-size: 1.5rem; font-weight: 800; margin: 36px 0 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .card { background: var(--surface); border: 2px solid var(--dark); border-top: 5px solid var(--red); border-radius: 14px; padding: 22px; box-shadow: 4px 4px 0 var(--dark); }
+    .card h3 { color: var(--dark); margin-bottom: 8px; font-size: 1.15rem; }
+    .card p { font-size: 0.95rem; color: #475569; }
+
+    /* باکس اقدام نهایی */
+    .offer-box { background: var(--dark); color: var(--surface); border: 2px solid var(--dark); border-radius: 16px; padding: 32px 20px; text-align: center; margin: 44px 0; box-shadow: 4px 4px 0 var(--red); }
+    .offer-box h2 { margin-bottom: 10px; font-size: 1.5rem; }
+    .offer-box h2 span { color: var(--red); }
+    .offer-box p { margin-bottom: 20px; color: #cbd5e1; }
+
+    footer { text-align: center; padding: 20px; font-size: 0.85rem; color: #64748b; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <div class="brand">نام <span>برند</span></div>
+      <a href="tel:09120000000" class="nav-cta">سفارش و تماس</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="tag">پیشنهاد ویژه تبلیغاتی</span>
+      <h1>سریع، قدرتمند و <span>متفاوت</span> بدرخشید</h1>
+ <p>معرفی کوتاه و جذاب خدمات یا محصول ویژه مشتری با تمرکز بر مزیت رقابتی و جذب سریع مخاطب.</p>
+      <div class="actions">
+        <a href="https://wa.me/989120000000" class="btn-red">ثبت سفارش در واتساپ</a>
+        <a href="#items" class="btn-dark">مشاهده گزینه‌ها</a>
+      </div>
+    </section>
+
+    <h2 id="items" class="section-title">موارد و خدمات ویژه</h2>
+    <section class="grid">
+      <div class="card">
+        <h3>گزینه اول</h3>
+        <p>توضیح کوتاه درباره ویژگی اصلی، سرعت تحویل یا مزیت این بخش برای مشتری.</p>
+      </div>
+      <div class="card">
+        <h3>گزینه دوم</h3>
+        <p>توضیح کوتاه درباره ویژگی اصلی، سرعت تحویل یا مزیت این بخش برای مشتری.</p>
+      </div>
+      <div class="card">
+        <h3>گزینه سوم</h3>
+        <p>توضیح کوتاه درباره ویژگی اصلی، سرعت تحویل یا مزیت این بخش برای مشتری.</p>
+      </div>
+    </section     
